@@ -8,3 +8,4 @@ Source: `modules/vector_toolsetA.py`
 
     import qpy
     qpy.clip("polygon_to_be_clipped.shp", "extent_polygon.shp", "output_polygon.shp")
+
