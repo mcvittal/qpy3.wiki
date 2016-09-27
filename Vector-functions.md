@@ -10,3 +10,13 @@ Source: `modules/vector_toolsetA.py`
     qpy.clip("polygon_to_be_clipped.shp", "extent_polygon.shp", "output_polygon.shp")
 
 ![Graphical example of the clip function](https://raw.githubusercontent.com/wiki/mcvittal/qpy/images/clip_function.png)
+
+## erase
+A reverse of the clip function. Erases overlaying polygon features from an input polygon.  
+Source: `modules/vector_toolsetA.py`
+
+### Example:
+    import qpy
+    qpy.erase("erased.shp", "cutter.shp", "output_polygon.shp")
+
+![Graphical example of the erase function](https://raw.githubusercontent.com/wiki/mcvittal/qpy/images/erase_function.png)
