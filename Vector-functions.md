@@ -20,3 +20,10 @@ Source: `modules/vector_toolsetA.py`
     qpy.erase("erased.shp", "cutter.shp", "output_polygon.shp")
 
 ![Graphical example of the erase function](https://raw.githubusercontent.com/wiki/mcvittal/qpy/images/erase_function.png)
+
+## intersect
+Calculates the geometric intersection of two polygons. 
+
+### Example:
+    import qpy
+    qpy.intersect("shape1.shp", "shape2.shp", "output_polygon.shp")
