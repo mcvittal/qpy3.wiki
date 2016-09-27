@@ -22,10 +22,15 @@ Source: `modules/vector_toolsetA.py`
 ![Graphical example of the erase function](https://raw.githubusercontent.com/wiki/mcvittal/qpy/images/erase_function.png)
 
 ## intersect
-Calculates the geometric intersection of two polygons. 
+Calculates the geometric intersection of two shapefiles. 
 
 ### Example:
-    import qpy
-    qpy.intersect("shape1.shp", "shape2.shp", "output_polygon.shp")
+    impodntersect("shape1.shp", "shape2.shp", "output_polygon.shp")
 
-![Graphical example of the intersect function](https://raw.githubusercontent.com/wiki/mcvittal/qpy/images/intersect_function.png)
+![Graphicaldgithubusercontent.com/wiki/mcvittal/qpy/images/intersect_function.png)
+
+## merge
+Merges two shapefiles together. 
+
+
+
