@@ -27,3 +27,5 @@ Calculates the geometric intersection of two polygons.
 ### Example:
     import qpy
     qpy.intersect("shape1.shp", "shape2.shp", "output_polygon.shp")
+
+![Graphical example of the intersect function](https://raw.githubusercontent.com/wiki/mcvittal/qpy/images/intersect_function.png)
