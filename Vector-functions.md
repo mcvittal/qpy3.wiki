@@ -25,9 +25,9 @@ Source: `modules/vector_toolsetA.py`
 Calculates the geometric intersection of two shapefiles. 
 
 ### Example:
-    impodntersect("shape1.shp", "shape2.shp", "output_polygon.shp")
+    qpy.intersect("shape1.shp", "shape2.shp", "output_polygon.shp")
 
-![Graphicaldgithubusercontent.com/wiki/mcvittal/qpy/images/intersect_function.png)
+![Graphical example of the intersect function](https://raw.githubusercontent.com/wiki/mcvittal/qpy/images/intersect_function.png)
 
 ## merge
 Merges two shapefiles together. 
