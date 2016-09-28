@@ -30,7 +30,7 @@ Calculates the geometric intersection of two shapefiles.
 ![Graphical example of the intersect function](https://raw.githubusercontent.com/wiki/mcvittal/qpy/images/intersect_function.png)
 
 ## merge
-Merges two shapefiles together. 
+Merges two shapefiles together. Can be points, lines, or polygons.
 
 
 
