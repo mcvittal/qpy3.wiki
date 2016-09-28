@@ -18,13 +18,15 @@ Source: `modules/vector_toolsetA.py`
     qpy.erase("erased.shp", "cutter.shp", "output_polygon.shp")
 
 ## intersect
-Calculates the geometric intersection of two shapefiles. 
+Calculates the geometric intersection of two shapefiles.  
+Source: `modules/vector_toolsetA.py`
 
 ### Example:
     qpy.intersect("shape1.shp", "shape2.shp", "output_shape.shp")
 
 ## merge
-Merges two shapefiles together. Can be points, lines, or polygons, but must all be the same type.
+Merges two shapefiles together. Can be points, lines, or polygons, but must all be the same type.  
+Source: `modules/vector_toolsetA.py`
 
 ### Example:
     qpy.merge("shape1.shp", "shape2.shp", "output_shape.shp")
@@ -32,13 +34,15 @@ Merges two shapefiles together. Can be points, lines, or polygons, but must all 
 To merge more than two shapefiles, use the merge_multiple or merge_folder method.
 
 ## merge_multiple
-Merges a list of shapefiles together. Uses the merge method, so must all be the same data type.
+Merges a list of shapefiles together. Uses the merge method, so must all be the same data type.  
+Source: `modules/vector_toolsetA.py`
 
 ### Example:
     qpy.merge_multiple(["shape1.shp", "shape2.shp", "shape3.shp", "shape4.shp", "shape5.shp"], "output_shape.shp")
 
 ## merge_folder
-Merges a folder of shapefiles.
+Merges a folder of shapefiles.  
+Source: `modules/vector_toolsetA.py`
 
 ### Example:
     qpy.merge_folder("/home/mcvittal/gis/tobemerged", "output_shape.shp")
