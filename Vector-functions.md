@@ -48,5 +48,11 @@ Source: `modules/vector_toolsetA.py`
     qpy.merge_folder("/home/mcvittal/gis/tobemerged", "output_shape.shp")
 
 
+## select  
+Extracts features from a shapefile based on SQL table selection.  
+NOTE: ogr2ogr is not working in my test environment on Windows, but it works on my Linux test environment. YMMV.
+
+### Example:
+    qpy.select("roads.shp", "ferguson_road.shp", "ROADNAM LIKE 'Ferguson%'")
 
 
