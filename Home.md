@@ -34,13 +34,11 @@ Or, if you have your shebang set up properly:
 
 ### Windows
 
-Currently a nice fully standalone solution like in Linux has not yet been found. Instead, your standalone script must be called within an instance of QGIS from the python console like this:
-
-    >>> import os; os.chdir(r"C:\path\to\script\folder"); execfile("my_qpy_script.py")
+Ensure that you are running an OSGeo4W shell, and execute either `python-qgis` or `python-qgis-ltr`, whichever one is available. This library is tested using the ltr Python shell on Windows. The windows version is still under development so it may or may not successfully import qpy. 
 
 ### OSX
 
-OSX is currently not supported due to not having access to Apple products. Feel free to test and submit a pull request.
+OSX is currently not supported due to not having access to Apple products, and most likely will never be supported unless an OSX developer joins the project. Most likely, the linux instructions should work fine but I don't know. I recommend dual-booting a Linux distro or running one in a VM until OSX is "officially" supported.
 
 
 
