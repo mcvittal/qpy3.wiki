@@ -6,7 +6,7 @@ This wiki will provide code samples and documentation on all processing function
 
 ### Ensuring that qpy is in your system path
 
-If this project was not installed via pip, and is not sitting somewhere in your path, or you just want to be sure your script will execute, add the following lines to your python script at the top:
+If this project is not sitting somewhere in your path, or you just want to be sure your script will execute, add the following lines to your python script at the top/in your python shell:
 
     import sys
     sys.path.append("/path/to/qpy/project/folder")
