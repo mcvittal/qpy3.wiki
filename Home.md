@@ -40,6 +40,12 @@ Ensure that you are running an OSGeo4W shell, and execute either `python-qgis` o
 
 OSX is currently not supported due to not having access to Apple products, and most likely will never be supported unless an OSX developer joins the project. Most likely, the linux instructions should work fine but I don't know. I recommend dual-booting a Linux distro or running one in a VM until OSX is "officially" supported.
 
+## Tools available
+
+[Vector functions](Vector-functions.md)  
+[Raster functions](Raster-functions.md)
+
+
 
 
 
